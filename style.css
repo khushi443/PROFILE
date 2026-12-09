@@ -1,0 +1,183 @@
+
+/* Google Font */
+@import url('https://fonts.googleapis.com/css2?family=Poppins:wght@400;500;600;700&display=swap');
+
+/* Basic Styling */
+* {
+    box-sizing: border-box;
+}
+
+body {
+    background-color: lightgrey;
+    font-family: 'Poppins', Arial, sans-serif;
+    margin: 0;
+    padding: 35px 15px;
+}
+
+/* Main Card */
+.profile-card {
+    background-color: white;
+    max-width: 750px;
+    margin: 25px auto;
+    padding: 40px;
+    border-radius: 22px;
+    text-align: center;
+    box-shadow: 0 10px 35px rgba(0, 0, 0, 0.15);
+    overflow: hidden;
+    position: relative;
+}
+
+/* Top Decorative Line */
+.top-line {
+    height: 7px;
+    background: linear-gradient(to right, blue, purple);
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+}
+
+/* Profile Avatar */
+.avatar {
+    width: 95px;
+    height: 95px;
+    background: linear-gradient(135deg, blue, purple);
+    color: white;
+    font-size: 45px;
+    font-weight: bold;
+    border-radius: 50%;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    margin: 15px auto;
+    box-shadow: 0 5px 15px rgba(0, 0, 150, 0.25);
+}
+
+/* Main Heading */
+h1 {
+    color: blue;
+    text-align: center;
+    font-size: 32px;
+    margin-bottom: 5px;
+}
+
+.subtitle {
+    color: #777;
+    font-size: 15px;
+    margin-bottom: 30px;
+}
+
+/* Student Details */
+.details {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 15px;
+    margin: 25px 0;
+}
+
+.detail-box {
+    background-color: #f2f4ff;
+    padding: 20px 10px;
+    border-radius: 12px;
+    border-bottom: 3px solid blue;
+}
+
+.icon {
+    font-size: 27px;
+}
+
+.detail-box h3 {
+    font-size: 15px;
+    color: #222;
+    margin: 10px 0 5px;
+}
+
+.detail-box p {
+    font-size: 16px;
+    color: #555;
+    margin: 0;
+    overflow-wrap: anywhere;
+}
+
+/* About Section */
+.about {
+    text-align: left;
+    margin-top: 35px;
+}
+
+.about h2,
+.skills h2 {
+    color: blue;
+    font-size: 22px;
+    border-left: 4px solid blue;
+    padding-left: 12px;
+}
+
+.about p {
+    font-size: 18px;
+    color: #444;
+    line-height: 1.8;
+    text-align: justify;
+}
+
+/* Interests Section */
+.skills {
+    margin-top: 30px;
+    text-align: left;
+}
+
+.skills span {
+    display: inline-block;
+    background-color: #e8eaff;
+    color: blue;
+    padding: 9px 15px;
+    border-radius: 20px;
+    margin: 5px 4px;
+    font-size: 14px;
+}
+
+/* Contact Button */
+.contact-btn {
+    display: inline-block;
+    background-color: black;
+    color: white;
+    text-decoration: none;
+    padding: 14px 35px;
+    border-radius: 8px;
+    font-size: 17px;
+    margin-top: 30px;
+    transition: 0.3s;
+}
+
+.contact-btn:hover {
+    background-color: blue;
+    transform: translateY(-4px);
+    box-shadow: 0 5px 15px rgba(0, 0, 255, 0.3);
+}
+
+/* Footer */
+.footer {
+    color: #888;
+    font-size: 13px;
+    margin-top: 30px;
+}
+
+/* Mobile Responsive */
+@media (max-width: 600px) {
+
+    .profile-card {
+        padding: 30px 18px;
+    }
+
+    h1 {
+        font-size: 25px;
+    }
+
+    .details {
+        grid-template-columns: 1fr;
+    }
+
+    .about p {
+        font-size: 18px;
+    }
+}
